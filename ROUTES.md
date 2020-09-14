@@ -21,8 +21,7 @@
 | /comments                | GET    | Get all the comments in chat          |
 |                          | POST   | Post comment in the chat              |
 | /comments/:id            | GET    | Get specific comment in chat          |
-|                          | POST   | Create an update for a petition       |
-|                          | DELETE | Delete a comment in the cha           |
+|                          | DELETE | Delete a comment in the chat          |
 
 ## Front End Routes
 
