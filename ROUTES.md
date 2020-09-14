@@ -5,6 +5,7 @@
 | Route                    | Method | Description                           |
 | ------------------------ | ------ | ------------------------------------- |
 | /users                   | POST   | User sign up action                   |
+|                          | GET    | Get all users.                        |
 | /users/:id               | GET    | User page                             |
 |                          | PATCH  | Editing user details                  |
 |                          | DELETE | Deleting your account                 |
